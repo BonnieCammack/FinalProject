@@ -1,4 +1,4 @@
-{
+*{
     margin: 0;
     padding: 0;
     box-sizing: border-box;
@@ -224,7 +224,7 @@ nav a:hover {
 
 .contact-card h2 {
     font-family: 'Cinzel', serif;
-    font-size: 32px;
+    font-size: 26px;
     font-weight: 400;
 }
 
@@ -242,10 +242,16 @@ nav a:hover {
 
 .contact-card p {
     font-family: 'Delius Unicase', cursive;
-    font-size: 20px;
+    font-size: 16px;
     font-weight: 400;
     text-align: center;
     margin-top: 60px;
+}
+
+.contact-card a {
+    color: #2C0707;
+    text-decoration: none;
+    overflow-wrap: break-word;
 }
 
 .contact-card a:hover {
@@ -274,13 +280,14 @@ form label {
 form input,
 form textarea {
     width: 100%;
-    background-color: #C0AEA0
-    color: #2C0707;
+    box-sizing: border-box;
+    color: #201614;
+    background-color: #C0AEA0;
     font-family: 'Delius Unicase', cursive;
     font-size: 16px;
     padding: 12px;
-    border: 1px solid #201614;
     border-radius: 5px;
+    border: 1px solid #201614;
     margin-bottom: 20px;
 }
 
@@ -309,6 +316,13 @@ footer {
     padding: 25px 30px;
 }
 
+.footer-brand {
+    width: 35%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
 .footer-brand img {
     width: 200px;
     max-width: 100%;
@@ -319,6 +333,12 @@ footer h3 {
     font-size: 20px;
     font-weight: 700;
     margin-bottom: 5px;
+}
+
+.hours {
+    width: 30%;
+    border-left: 1px solid #C0AEA0;
+    padding-left: 15px;
 }
 
 .hours table {
@@ -346,11 +366,28 @@ footer h3 {
     padding-left: 25px;
 }
 
+.social-icons {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 25;
+}
+
 .social-icons img {
     width: 35px;
     height:35px;
     object-fit: contain;
 }
+
+.form-card {
+        width: 85%;
+        margin: 0 auto 80px;
+        padding: 40px;
+        box-sizing: border-box;
+    }
+
+    .form-card h2 {
+        font-size: 26px;
+    }
 
 @media screen and (max-width: 1100px) {
 
@@ -375,7 +412,16 @@ footer h3 {
     }
 
     .contact-card h2 {
-        font-size: 24px;
+        font-size: 20px;
+    }
+
+    .product-list {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .product-card {
+        width: 28%;
     }
 }
 
@@ -458,23 +504,13 @@ footer h3 {
     }
 
     .contact-card {
-        font-size: 95%;
-        margin-top: 250px;
+        width: 95%;
+        min-height: auto;
     }
 
     .contact-card p {
-        font-size: 18px;
+        font-size: 16px;
         margin-top: 30px;
-    }
-
-    .form-card {
-        width: 90%;
-        padding: 25px;
-        margin-bottom: 40px;
-    }
-
-    .form-card h2 {
-        font-size: 26px;
     }
 
     footer {
